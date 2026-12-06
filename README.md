@@ -2,13 +2,17 @@
 
 西浦太仓美食地图与转盘。支持中英文切换、餐饮筛选、订单截图识别和区域转盘。
 
-## 打开网页
+## 在线体验
 
-在 GitHub 下载 [MealSpin.html](MealSpin.html)，然后用浏览器打开本地文件。订单截图在浏览器本地处理。高德导航和外卖平台链接需要联网。
+[打开 MealSpin 网页](https://libing-zhu.github.io/MealSpin/)即可使用转盘和美食地图。订单截图在浏览器本地识别。
+
+## 下载
+
+可下载 [MealSpin.html](MealSpin.html) 并用浏览器打开。高德导航和外卖平台链接需要联网。
 
 ## 从源码构建
 
-解压 [MealSpin-source.zip](MealSpin-source.zip)，在解压目录运行：
+解压 [MealSpin-source.zip](MealSpin-source.zip)，在解压目录运行以下命令。
 
 ```sh
 python3 work/mealspin-v2/build.py
