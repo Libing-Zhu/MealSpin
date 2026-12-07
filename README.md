@@ -4,7 +4,11 @@
 
 ## 在线体验
 
-[打开 MealSpin 网页](https://libing-zhu.github.io/MealSpin/)即可使用转盘和美食地图。订单截图在浏览器本地识别。
+[打开 MealSpin 网页](https://libing-zhu.github.io/MealSpin/MealSpin.html)即可使用转盘和美食地图，无需登录。订单截图在浏览器本地识别。
+
+手机可直接扫下面的二维码打开网页。
+
+[![扫码打开 MealSpin](MealSpin-QR.svg)](https://libing-zhu.github.io/MealSpin/MealSpin.html)
 
 ## 下载
 
@@ -20,3 +24,4 @@ node work/mealspin-v2/check.cjs
 ```
 
 构建产物位于 `outputs/MealSpin_V2/MealSpin.html`。
+
