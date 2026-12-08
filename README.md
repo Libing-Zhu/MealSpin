@@ -10,6 +10,12 @@
 
 [![扫码打开 MealSpin](MealSpin-QR.svg)](https://libing-zhu.github.io/MealSpin/MealSpin.html)
 
+## 转盘推荐逻辑 Dashboard
+
+[打开 MealSpin Dashboard](https://libing-zhu.github.io/MealSpin/MealSpin_Wheel_Dashboard.html)，可切换中英文并体验转盘推荐演示。
+
+[![扫码打开 MealSpin Dashboard](MealSpin-Dashboard-QR.svg)](https://libing-zhu.github.io/MealSpin/MealSpin_Wheel_Dashboard.html)
+
 ## 下载
 
 可下载 [MealSpin.html](MealSpin.html) 并用浏览器打开。高德导航和外卖平台链接需要联网。
